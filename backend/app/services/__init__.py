@@ -1,0 +1,2 @@
+from app.services.molecule_generator import MoleculeGenerator as MoleculeGenerator
+from app.services.property_predictor import PropertyPredictor as PropertyPredictor
